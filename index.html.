@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Boibi 💗</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #ffd6e8, #d6e7ff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        position: relative;
+    }
+
+    /* Floating Hearts Background */
+    .floating-heart {
+        position: absolute;
+        font-size: 25px;
+        opacity: 0.7;
+        animation-name: floatHearts;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+        user-select: none;
+    }
+
+    @keyframes floatHearts {
+        0% { transform: translateY(100vh) translateX(0) rotate(0deg); opacity: 0.5; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-10vh) translateX(50px) rotate(360deg); opacity: 0; }
+    }
+
+    .container {
+        width: 90%;
+        max-width: 420px;
+        padding: 25px;
+        background: white;
+        border-radius: 22px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(0,0,0,0.1);
+        animation: fadeIn 0.6s ease;
+        position: relative;
+        z-index: 2;
+    }
+
+    @keyframes fadeIn {
+        from {opacity:0; transform: translateY(20px);}
+        to {opacity:1; transform: translateY(0);}
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        background: #ff9ac6;
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .heart-option {
+        font-size: 40px;
+        background: none;
+        border: none;
+        animation: heartbeat 1.2s infinite;
+    }
+
+    @keyframes heartbeat {
+        0% {transform: scale(1);}
+        50% {transform: scale(1.2);}
+        100% {transform: scale(1);}
+    }
+
+    .back-btn {
+        background: #f8b4d9;
+        color: white;
+    }
+</style>
+</head>
+<body>
+
+<!-- Floating hearts container -->
+<div id="hearts-container"></div>
+
+<!-- PAGE 1 -->
+<div class="container" id="page1">
+    <h2>Hey Boibi… 💗</h2>
+    <p>Can we talk for a moment?<br>There’s something important I want to tell you.</p>
+    <button onclick="showPage(2)">Okay, tell me 💞</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="container" id="page2" style="display:none;">
+    <h3>Choose what you want to hear first 😔💗</h3>
+    <button onclick="showPage(3)">I messed up… and I’m really sorry.</button>
+    <button onclick="showPage(3)">I promise I’ll be better for you.</button>
+    <button onclick="showPage(3)">Please forgive me boibi… you mean so much to me.</button>
+    <button onclick="showPage(3)">I love YOU till the last star afar ✨</button>
+    <button class="back-btn" onclick="showPage(1)">Back ⬅️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="container" id="page3" style="display:none;">
+    <h3>Tap the heart below, boibi… 💗</h3>
+    <p>There’s something from my heart for you.</p>
+    <button class="heart-option" onclick="showPage(4)">❤️</button>
+    <button class="back-btn" onclick="showPage(2)">Back ⬅️</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="container" id="page4" style="display:none;">
+    <h3>Pick a heart 💞</h3>
+    <button class="heart-option" onclick="showPage(5)">💗</button>
+    <button class="heart-option" onclick="showPage(6)">💖</button>
+    <button class="heart-option" onclick="showPage(7)">💘</button>
+    <button class="heart-option" onclick="showPage(8)">💞</button>
+    <button class="back-btn" onclick="showPage(3)">Back ⬅️</button>
+</div>
+
+<!-- SONG 1 -->
+<div class="container" id="page5" style="display:none;">
+    <h3>This reminds me of you… 💗</h3>
+    <a href="https://youtu.be/IJ9ZfE2W6x8" target="_blank">
+        <button>🎵 Teri Deewani – Kailash Kher</button>
+    </a>
+    <button onclick="showPage(9)">Next 💗</button>
+    <button class="back-btn" onclick="showPage(4)">Back ⬅️</button>
+</div>
+
+<!-- SONG 2 -->
+<div class="container" id="page6" style="display:none;">
+    <h3>This song is YOU, boibi… 💞</h3>
+    <a href="https://youtu.be/az6SmGFO-e4" target="_blank">
+        <button>🎵 Humsafar – BKD</button>
+    </a>
+    <button onclick="showPage(9)">Next 💗</button>
+    <button class="back-btn" onclick="showPage(4)">Back ⬅️</button>
+</div>
+
+<!-- SONG 3 -->
+<div class="container" id="page7" style="display:none;">
+    <h3>This one feels like us… 💗</h3>
+    <a href="https://youtu.be/dS0xKFRPDAQ" target="_blank">
+        <button>🎵 Kashmir Tu, Main Kanyakumari</button>
+    </a>
+    <button onclick="showPage(9)">Next 💗</button>
+    <button class="back-btn" onclick="showPage(4)">Back ⬅️</button>
+</div>
+
+<!-- SONG 4 -->
+<div class="container" id="page8" style="display:none;">
+    <h3>This hits differently… 😭💗</h3>
+    <a href="https://youtu.be/Io4uqfrfXfY" target="_blank">
+        <button>🎵 Tujhse Mera Hi Jee Nahi Bharta</button>
+    </a>
+    <button onclick="showPage(9)">Next 💗</button>
+    <button class="back-btn" onclick="showPage(4)">Back ⬅️</button>
+</div>
+
+<!-- CONFESSION PARAGRAPH -->
+<div class="container" id="page9" style="display:none;">
+    <h3>My Confession To You 💗</h3>
+    <p>
+    Boibi, I don’t know how you did it…    
+    but somehow you walked into my life and    
+    became the softest feeling in my hard days.    
+    You’re the kind of person someone prays for    
+    without even knowing what they’re praying for.    
+    I melt a little every time you choose me.    
+    </p>
+    <button onclick="showPage(10)">Next 💗</button>
+    <button class="back-btn" onclick="showPage(5)">Back ⬅️</button>
+</div>
+
+<!-- FINAL SLIDE -->
+<div class="container" id="page10" style="display:none;">
+    <h3>Open This When You Miss Me 💗</h3>
+    <p>
+    I love YOU infinitely, endlessly, completely, passionately,    
+    soulfully, deeply, immensely, proudly, lovingly,    
+    happily, trulyyyyy and always.    
+    </p>
+    <button onclick="showPage(11)">Next 💗</button>
+    <button class="back-btn" onclick="showPage(9)">Back ⬅️</button>
+</div>
+
+<!-- NEW REASSURANCE SLIDE -->
+<div class="container" id="page11" style="display:none;">
+    <h3>Open This Whenever You Think I Don't Love You 💖</h3>
+    <p>
+    Boibi, every second I miss you, every heartbeat thinks of you,    
+    every moment feels empty without your smile. 💗💞    
+    No matter what, you are my everything, my joy, my reason.    
+    I love you more than words, more than stars, more than life itself. 💘
+    </p>
+    <button class="heart-option" onclick="alert('💗💖💞 I LOVE YOU 💞💖💗')">💗</button>
+    <button class="back-btn" onclick="showPage(10)">Back ⬅️</button>
+</div>
+
+<script>
+// Function to show pages
+function showPage(n) {
+    for (let i = 1; i <= 11; i++) {
+        document.getElementById("page" + i).style.display = "none";
+    }
+    document.getElementById("page" + n).style.display = "block";
+}
+
+// Generate multiple floating hearts
+const heartsContainer = document.getElementById("hearts-container");
+const heartEmojis = ["💗","💖","💞","💘","💝"];
+for(let i=0; i<25; i++){
+    const heart = document.createElement("div");
+    heart.classList.add("floating-heart");
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.animationDuration = 5 + Math.random()*5 + "s";
+    heart.style.fontSize = 20 + Math.random()*20 + "px";
+    heart.innerText = heartEmojis[Math.floor(Math.random()*heartEmojis.length)];
+    heartsContainer.appendChild(heart);
+}
+</script>
+</body>
+</html>
